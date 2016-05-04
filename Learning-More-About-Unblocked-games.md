@@ -1,7 +1,7 @@
 **What are unblocked games?**
 The term unblocked games refer to games which can be played easily at work or in school because they are not blocked. Students and children cannot play all online games because gaming companies block either whole or some levels of games and to play these games you have to buy them. There are some sites that offer [unblocked games](https://en.wikipedia.org/wiki/Unlockable_game) where sometimes a proxy is also provided to play these games. With the help of these sites, children do not have to buy video games, and they can play these games for free.
 
-
+![unblocked games](http://grabscr.com/files/E1462371-shutterstock_125858642.jpg)
 
 **Pros and cons of video games:**
 Nowadays video games have become as essential for children as water. They have become an important part of their lives, and it is difficult to imagine a child who has not played a video game. These video games have both positive and negative effect on children.
